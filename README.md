@@ -149,6 +149,15 @@ optional LLM providers for the AI assistant · optional Abacus/Avolution portfol
 **AGPL-3.0** — see [`LICENSE`](LICENSE). A **[commercial license](COMMERCIAL-LICENSE.md)**
 is available for closed-source/SaaS use. © Anioko.
 
+## Conectar PostgreSQL
+
+| Campo | Valor |
+| Sistema | PostgreSQL |
+| Servidor | `postgres` |
+| Usuário | `postgres` |
+| Senha | `Key` |
+| Base de dados | `archie` |
+
 ---
 *Topics: `enterprise-architecture` `togaf` `archimate` `ea` `architecture-governance`
 `application-portfolio-management` `leanix-alternative` `ardoq-alternative` `archimate-3-2`
